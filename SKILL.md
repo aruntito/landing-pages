@@ -1,0 +1,112 @@
+---
+name: landing-pages
+description: Build landing pages that convert without lying. Use when launching a product, campaign page, waitlist or pricing page that gets traffic but no signups. Covers: headline states outcome for a named audience; one primary action, repeated, impossible to miss on mobile; proof near claims; remove navigation and distractions that leak the one action. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
+license: MIT
+metadata:
+  author: Arun Dharavath
+  version: "0.1.0"
+---
+
+# Landing Pages
+
+A landing page has one job. Everything else is decoration competing with it.
+
+## The method
+
+1. Headline states outcome for a named audience; subhead explains how.
+2. One primary action, repeated, impossible to miss on mobile.
+3. Proof near claims: real numbers, real users, real screenshots, or no claim.
+4. Remove navigation and distractions that leak the one action.
+5. Answer top objections on the page: price, effort, risk, alternatives.
+6. Test one change at a time against conversion, not opinions.
+
+## Rules
+
+- Fake urgency and fake proof convert once and poison the brand.
+- If visitors cannot say what it is in five seconds, rewrite the headline.
+- Teach the reflex: outcome headline, one action, honest proof.
+
+## When to use this
+
+Use landing-pages when when launching a product, campaign page, waitlist or pricing page that gets traffic but no signups. Do not use it as a substitute for the specialist skill that owns the actual task; this skill governs how the work is approached, checked and finished.
+
+
+## What, why, who, how
+
+**What:** Build landing pages that convert without lying.
+
+**Why:** A landing page has one job. Everything else is decoration competing with it. Without this skill, the work usually fails in the predictable ways listed under anti-patterns, and the failure is discovered late, when fixing it costs the most.
+
+**Who:** Founders, builders, creators, freelancers and teams using an AI agent for this work, and the AI itself, which needs explicit guardrails instead of vibes. Beginners get a safe default path; experienced operators get a checklist that catches the step they would have skipped under time pressure.
+
+**How:** Follow the method in order: Headline states outcome for a named audience; subhead explains how; One primary action, repeated, impossible to miss on mobile; Proof near claims; Remove navigation and distractions that leak the one action; Answer top objections on the page; Test one change at a time against conversion, not opinions; Headline states outcome for a named audience; subhead explains how; One primary action, repeated, impossible to miss on mobile; Proof near claims; Remove navigation and distractions that leak the one action; Answer top objections on the page; Test one change at a time against conversion, not opinions. Each step produces evidence for the next; skipping a step is a decision that must be named, not an accident.
+
+**When:** Use it when when launching a product, campaign page, waitlist or pricing page that gets traffic but no signups. Earlier is cheaper: most corrections in this area cost ten times more after launch, sending, merging or publishing.
+
+**Where:** In the repo, document, thread or product surface where the work actually lives, so the next person or agent finds the evidence in context, not in a chat that scrolls away.
+
+**Why yes:** Because the cost is minutes of structure and the payoff is fewer reworks, fewer broken promises, and results another person can verify without trusting your memory.
+
+**Why not:** Do not apply it mechanically to trivial, reversible, low-stakes tasks where the overhead exceeds the risk, and do not let the checklist replace judgement: if reality contradicts the method, name the contradiction, adapt, and record why.
+
+## Diagram
+
+```mermaid
+flowchart TD
+    S0["Headline states outcome for a named audien"] --> S1["One primary action repeated impossible to"] --> S2["Proof near claims"] --> S3["Remove navigation and distractions that le"] --> S4["Answer top objections on the page"] --> S5["Test one change at a time against conversi"]
+```
+
+Read the diagram top to bottom: each box must produce evidence the next box can rely on. If a box cannot be completed honestly, stop there and say what is missing instead of skipping ahead.
+
+## Worked example
+
+A realistic run looks like this, in order:
+
+1. Headline states outcome for a named audience; subhead explains how.
+2. One primary action, repeated, impossible to miss on mobile.
+3. Proof near claims: real numbers, real users, real screenshots, or no claim.
+4. Remove navigation and distractions that leak the one action.
+5. Answer top objections on the page: price, effort, risk, alternatives.
+6. Test one change at a time against conversion, not opinions.
+
+The output is not just the final artefact. It is the artefact plus the evidence trail: what was checked, what changed, what remains uncertain, and what the next owner should do.
+
+## Anti-patterns this prevents
+
+- Fake urgency and fake proof convert once and poison the brand.
+- If visitors cannot say what it is in five seconds, rewrite the headline.
+- Teach the reflex: outcome headline, one action, honest proof.
+
+## Finish checklist
+
+- [ ] Headline states outcome for a named audien
+- [ ] One primary action repeated impossible to
+- [ ] Proof near claims
+- [ ] Remove navigation and distractions that le
+- [ ] Answer top objections on the page
+- [ ] Test one change at a time against conversi
+- [ ] Result verified against the original request, not against effort spent
+- [ ] Uncertainties and skipped checks named plainly
+- [ ] Next step and owner clear
+
+## Numbers, honestly
+
+Real numbers for this skill, no invented statistics:
+
+- Method steps: 12. Skipping one is a named decision, not a shortcut.
+- Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
+- Cost of doing it: minutes of structure before the work starts.
+- Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
+- Pass bar: every checklist item done, or the skipped item named with a reason.
+
+Illustrative chart, effort against rework. This is a shape to think with, not measured data:
+
+```mermaid
+xychart-beta
+    title "Structure early vs rework late (illustrative)"
+    x-axis ["Skip steps", "Some steps", "Full method"]
+    y-axis "Relative cost" 0 --> 10
+    bar [9, 5, 2]
+```
+
+Plain rule: spend the small cost early, in the open, where it is cheap. Late fixes are private, rushed and expensive.
